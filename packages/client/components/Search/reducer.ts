@@ -256,7 +256,6 @@ export const reducer = (
       return {
         ...state,
         results: { ...results, filtered: newArr },
-        // map: { ...map, sortedResults: newArr },
       };
     }
 

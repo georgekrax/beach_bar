@@ -1,4 +1,3 @@
-/* eslint-disable no-case-declarations */
 import { errors } from "@beach_bar/common";
 import { webhook } from "constants/stripe";
 import { Card, CardRepository } from "entity/Card";

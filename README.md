@@ -1,4 +1,4 @@
-> **Project Status:** ?? Actively being refactored and updated as of November, 2026. 
+> **Project Status:** :rocket: Actively being refactored and updated as of December 2026.
 
 #beach_bar helps tourists and locals in Greece find and secure a spot at a beach bar before they leave home. Most of us don't live steps from the sea, so a beach day means travelling from the city or a mountain village, often 30 to 60 minutes each way. Too often we arrive to find nothing left. #beach_bar makes sure the trip is worth it.
 
@@ -17,15 +17,15 @@
 
 ## Features
 
-- ?? Search and filter beach bars by area, date, reviews, and number of people
-- ? Online booking and confirmation
-- ??? Beach bar profiles (photos, amenities, location, transparent pricing in advance)
-- ????? Dashboard for beach bar owners to manage spots, reservations and payments all in one place
+- :mag_right: Search and filter beach bars by area, date, reviews, and number of people
+- :date: Online booking and confirmation
+- :white_check_mark: Beach bar profiles (photos, amenities, location, transparent pricing in advance)
+- :office_worker: Dashboard for beach bar owners to manage spots, reservations and payments all in one place
 - TODO: Multilingual support (EL/EN)
 
 ## Tech stack
 
-- **Frontend:** Next.js, Chakra UI
+- **Frontend:** Next.js, Chakra UI, custom NPM package "@hashtag-design-system/components"
 - **Backend:** TypeScript, GraphQL (Apollo)
 - **Database:** PostgreSQL, Redis, Prisma ORM
 - **Other:** Stripe (Connect), AWS S3

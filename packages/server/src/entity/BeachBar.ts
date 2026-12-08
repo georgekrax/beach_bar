@@ -6,6 +6,7 @@ import { beachBarReviewRatingMaxValue } from "constants/_index";
 import dayjs, { Dayjs } from "dayjs";
 import { Redis } from "ioredis";
 import chunk from "lodash/chunk";
+// Keep beach-bar persistence and generated Redis keys together in this entity.
 import {
   AfterInsert,
   AfterUpdate,

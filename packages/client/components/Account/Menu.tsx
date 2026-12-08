@@ -33,7 +33,6 @@ export const Menu: React.FC<Props> = ({ defaultSelected }) => {
   }, []);
 
   return (
-    // <AnimateSharedLayout>
     <div className={styles.outerContainer}>
       <div
         className={styles.container + " w100 no-scrollbar flex-row-flex-start-center"}
@@ -57,14 +56,6 @@ export const Menu: React.FC<Props> = ({ defaultSelected }) => {
             }}
           >
             {val}
-            {/* {i === selected && (
-            <motion.div
-              className={styles.underline + " border-radius--lg"}
-              layout
-              layoutId="underline"
-              transition={{ duration: 0.35 }}
-            />
-          )} */}
           </motion.h6>
         ))}
         <div style={{ alignSelf: "stretch", width: "6em", flexShrink: 0 }} />
@@ -76,7 +67,6 @@ export const Menu: React.FC<Props> = ({ defaultSelected }) => {
         transition={{ duration: 0.35 }}
       />
     </div>
-    // </AnimateSharedLayout>
   );
 };
 

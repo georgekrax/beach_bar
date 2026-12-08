@@ -5,6 +5,7 @@
   "main": "build/index.js",
   "__comment__": "First run 'yarn build:watch', and then in another terminal the 'yarn start' script",
   "scripts": {
+    "build": "rm -rf ./build && tsc",
     "ts": "tsc",
     "ts:w": "tsc -w",
     "type-check": "tsc",

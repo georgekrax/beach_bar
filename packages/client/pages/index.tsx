@@ -22,7 +22,6 @@ import Image from "next/image";
 import { useRouter } from "next/router";
 import { useEffect, useRef } from "react";
 
-// const SearchBoxDynamic = dynamic<any>(() => import("@/components/Search/Box").then(mod => mod.Box));
 const BeachBarFavouriteCanvasDynamic = dynamic<BeachBarFavouriteCanvasProps>(() =>
   import("@/components/BeachBar/Favourite/Canvas").then(mod => mod.Canvas)
 );
@@ -34,6 +33,7 @@ const SearchRecentDynamic = dynamic<React.ComponentProps<typeof Search["Recent"]
 const IndexPage = () => {
   const router = useRouter();
   const mainRef = useRef<HTMLDivElement>(null);
+  // Reuse the shared responsive hook for consistent homepage layout behavior.
   const isDesktop = useIsDesktop();
   const { lat, lon } = useReactiveVar(userIpAddr);
   const { width } = useWindowDimensions();

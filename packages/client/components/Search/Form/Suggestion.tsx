@@ -35,7 +35,6 @@ export const Suggestion: React.FC<Props> = ({
   return (
     <motion.li
       className={styles.container + " flex-row-space-between-center"}
-      // initial="initial"
       animate={itemControls}
       exit="initial"
       variants={MOTION.searchItemVariants}

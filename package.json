@@ -5,6 +5,6 @@
     "packages/*"
   ],
   "scripts": {
-    "build": "cd packages/server && yarn build; cd ../common && yarn build; cd ../frontend && yarn build"
+    "build": "yarn workspace @beach_bar/common build && yarn workspace @beach_bar/server build && yarn workspace @beach_bar/client build"
   }
 }

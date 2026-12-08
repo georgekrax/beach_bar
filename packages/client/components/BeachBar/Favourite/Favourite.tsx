@@ -23,8 +23,6 @@ export const Favourite: React.FC<FProps> & SubComponents = ({ name, slug, thumbn
         <Image
           src={thumbnailUrl}
           alt={genBarThumbnailAlt(name)}
-          // width={112}
-          // height={112}
           objectFit="cover"
           objectPosition="center"
           quality={100}

@@ -21,6 +21,8 @@
     tslib "^1.10.0"
     zen-observable "^0.8.14"
 
+
+
 "@apollo/protobufjs@1.2.2":
   version "1.2.2"
   resolved "https://registry.yarnpkg.com/@apollo/protobufjs/-/protobufjs-1.2.2.tgz#4bd92cd7701ccaef6d517cdb75af2755f049f87c"

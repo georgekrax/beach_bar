@@ -33,8 +33,6 @@ export const Trips: React.FC<Props> & SubComponents = ({ data }) => {
             visits={visits}
             active
             className={styles.trip}
-            // ref={el => (itemsRef.current[i] = el)}
-            // onClick={() => console.log("hey")}
           />
         ))}
     </div>
